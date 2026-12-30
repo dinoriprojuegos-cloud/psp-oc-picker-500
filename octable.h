@@ -10,7 +10,7 @@
 //#define PLL_DEFAULT_DEN 0x16
 
 #define OC_MINIMAL_DELAY 100000
-#define PLL_DEFAULT_DEN  0x12
+#define PLL_DEFAULT_DEN  0x11
 
 #define _CONCAT(a, b) a##b
 #define CONCAT(a, b) _CONCAT(a, b)
